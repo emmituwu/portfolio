@@ -11,14 +11,14 @@ const shot = (name: string) => `/img/${name}.webp`;
 const es = {
   meta: {
     title: "Emma Seo, desarrolladora frontend",
-    description: "Portfolio de Emma Seo, desarrolladora frontend en Buenos Aires. Angular, React y TypeScript.",
+    description: "Portfolio de Emma Seo, desarrolladora frontend en Buenos Aires. React, Next.js y TypeScript.",
   },
   skip: "Ir al contenido",
   nav: { projects: "Proyectos", experience: "Experiencia", contact: "Contacto" },
   other: { label: "English", short: "EN", href: "/en" },
   hero: {
     title: "Hola, soy Emma",
-    text: "Soy desarrolladora frontend en Buenos Aires. Trabajo con Angular en los sistemas internos del Hospital Alemán y hago mis propios proyectos con React y Next.js.",
+    text: "Soy desarrolladora frontend en Buenos Aires. Hago mis proyectos con React, Next.js y TypeScript, y en el Hospital Alemán desarrollo sistemas internos.",
     projects: "Ver proyectos",
     cv: "Descargar CV",
     cvHref: "/cv/Emma_Seo_CV_ES.pdf",
@@ -72,7 +72,7 @@ const es = {
     ],
     skillsTitle: "Con qué trabajo",
     skills: [
-      { name: "Frontend", list: "Angular, React, Next.js, TypeScript, JavaScript, HTML, SCSS, Tailwind CSS" },
+      { name: "Frontend", list: "React, Next.js, TypeScript, JavaScript, Angular, HTML, SCSS, Tailwind CSS" },
       { name: "Datos", list: "APIs REST, MySQL, Supabase y lo básico de PostgreSQL, Node.js y Python" },
       { name: "Herramientas", list: "Git, GitHub, npm, Lighthouse, Vercel" },
       { name: "Idiomas", list: "Español nativo, inglés avanzado, coreano básico" },
@@ -91,14 +91,14 @@ export type Content = typeof es;
 const en: Content = {
   meta: {
     title: "Emma Seo, frontend developer",
-    description: "Portfolio of Emma Seo, a frontend developer in Buenos Aires. Angular, React and TypeScript.",
+    description: "Portfolio of Emma Seo, a frontend developer in Buenos Aires. React, Next.js and TypeScript.",
   },
   skip: "Skip to content",
   nav: { projects: "Projects", experience: "Experience", contact: "Contact" },
   other: { label: "Español", short: "ES", href: "/" },
   hero: {
     title: "Hi, I’m Emma",
-    text: "I’m a frontend developer in Buenos Aires. I work with Angular on Hospital Alemán’s internal systems and build my own projects with React and Next.js.",
+    text: "I’m a frontend developer in Buenos Aires. I build my projects with React, Next.js and TypeScript, and I develop internal systems at Hospital Alemán.",
     projects: "See projects",
     cv: "Download résumé",
     cvHref: "/cv/Emma_Seo_Resume_EN.pdf",
@@ -135,7 +135,7 @@ const en: Content = {
     ],
     skillsTitle: "What I work with",
     skills: [
-      { name: "Frontend", list: "Angular, React, Next.js, TypeScript, JavaScript, HTML, SCSS, Tailwind CSS" },
+      { name: "Frontend", list: "React, Next.js, TypeScript, JavaScript, Angular, HTML, SCSS, Tailwind CSS" },
       { name: "Data", list: "REST APIs, MySQL, Supabase and the basics of PostgreSQL, Node.js and Python" },
       { name: "Tools", list: "Git, GitHub, npm, Lighthouse, Vercel" },
       { name: "Languages", list: "Native Spanish, advanced English, basic Korean" },
